@@ -16,7 +16,7 @@ public class StockCheckResponse {
     private String medicineCode;
 
     private int requestedQty;
-
+    private int localStock;
     private boolean available;
 
     private String source;
